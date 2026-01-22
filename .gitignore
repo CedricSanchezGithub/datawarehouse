@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+# Data et DB locales (à ne pas versionner généralement)
+data/*.csv
+dwh/*.db
+# dbt artifacts
+hospital_dwh/target/
+hospital_dwh/dbt_packages/
+hospital_dwh/logs/
